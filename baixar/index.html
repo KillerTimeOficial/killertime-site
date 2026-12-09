@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixar o KillerTime</title>
+<meta name="description" content="Baixe o KillerTime de graça. No Android, em 2 passos pelo teste do Google Play.">
+<link rel="icon" href="/icone-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="/icone-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/icone-192.png">
+<link rel="canonical" href="https://killertime.com.br/baixar/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KillerTime">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://killertime.com.br/baixar/">
+<meta property="og:title" content="Baixar o KillerTime">
+<meta property="og:description" content="Filmes, séries e jogos numa lista só. Android: 2 passos pelo teste do Google Play. Grátis.">
+<meta property="og:image" content="https://killertime.com.br/og.png">
+<meta name="theme-color" content="#0B0A10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/estilo.css">
+<!--
+  Esta página é o LINK ÚNICO pra divulgar (bio, QR, WhatsApp): killertime.com.br/baixar
+  Quem decide a loja é o LOJAS abaixo: com o endereço lá, quem abrir no aparelho certo vai direto pra loja.
+-->
+<script>
+  // ⚠️ LOJAS é só pra LOJA OFICIAL: com endereço aqui, quem abre no aparelho certo é levado direto, sem ver esta página.
+  // 08/12/2026: o iPhone 1.0 está APROVADO mas ainda não liberado (só sai com o "sim" do Edu). Quando sair na App Store,
+  // trocar `iphone` por "https://apps.apple.com/br/app/killertime/id6820068615" e o cartão do iPhone abaixo.
+  // Android: quando sair do teste e entrar no Google Play, pôr "https://play.google.com/store/apps/details?id=br.com.killertime.app".
+  const LOJAS = {
+    iphone: null,
+    android: null,
+  };
+  const ua = navigator.userAgent;
+  // iPad novo se apresenta como Mac — o toque é o que denuncia.
+  const aparelho = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)
+    ? "iphone" : /Android/.test(ua) ? "android" : "computador";
+  if (LOJAS[aparelho]) location.replace(LOJAS[aparelho]);
+  document.documentElement.dataset.aparelho = aparelho;
+</script>
+<style>
+  .pagina { padding: 24px 0 48px; }
+  .estreita { max-width: 30rem; margin: 0 auto; padding: 0 20px; }
+  .pagina h1 { font-size: clamp(2.2rem, 8vw, 3.2rem); text-align: center; }
+  .pagina .sub { margin: 14px auto 0; color: var(--txt2); font-size: 1.08rem; text-align: center; }
+  .killer-topo { display: block; width: 120px; margin: 0 auto 10px; }
+  .lojas { display: grid; gap: 14px; margin-top: 28px; }
+  .loja { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: center; }
+  .loja h2 { font-family: Figtree, sans-serif; font-weight: 800; font-size: 1.1rem; }
+  .loja p { margin: 2px 0 0; font-size: .95rem; color: var(--txt2); }
+  .loja .ic { width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: var(--sup3); color: var(--txt); }
+  .loja .botao { margin-top: 12px; padding: 12px 20px; font-size: .95rem; }
+  .loja.sua { border-color: var(--rosa); box-shadow: 0 0 0 1px var(--rosa); }
+  .android { margin-top: 40px; scroll-margin-top: 16px; }
+  .android h2 { font-size: 1.8rem; margin-top: 12px; }
+  .android > p { margin-top: 10px; color: var(--txt2); }
+  .antes { margin-top: 16px; padding: 14px 16px; border-radius: 16px; background: var(--sup2); font-size: .95rem; color: var(--txt2); }
+  .antes strong { color: var(--txt); }
+  .etapas { list-style: none; padding: 0; margin: 22px 0 0; counter-reset: e; display: grid; gap: 14px; }
+  .etapas li { counter-increment: e; position: relative; padding: 18px 18px 18px 64px; border-radius: 20px; background: var(--sup); border: 1px solid var(--borda); }
+  .etapas li::before { content: counter(e); position: absolute; left: 16px; top: 16px; width: 34px; height: 34px; border-radius: 50%;
+                       background: var(--rosa); color: #1A0710; font-weight: 800; display: grid; place-items: center; }
+  .etapas h3 { font-family: Figtree, sans-serif; font-weight: 800; font-size: 1.05rem; }
+  .etapas .botao { margin-top: 10px; padding: 12px 20px; font-size: .95rem; }
+  .etapas p { margin: 10px 0 0; font-size: .95rem; color: var(--txt2); }
+  .etapas p strong { color: var(--txt); }
+  .ajuda { margin-top: 24px; }
+  .ajuda h3 { font-family: Figtree, sans-serif; font-weight: 800; font-size: 1rem; }
+  .ajuda ul { margin: 8px 0 0; padding-left: 1.2rem; display: grid; gap: 8px; font-size: .95rem; color: var(--txt2); }
+  .ajuda strong { color: var(--txt); }
+  .obrigado { margin-top: 18px; font-size: .95rem; color: var(--txt2); }
+  .contato { margin-top: 28px; font-size: .95rem; color: var(--txt2); text-align: center; }
+</style>
+</head>
+<body>
+<header class="topo"><div class="largura">
+  <a class="marca" href="/"><img src="/icone-96.png" alt="" width="34" height="34">KillerTime</a>
+  <nav aria-label="Principal"><a href="/suporte/">Ajuda</a><a href="/privacidade/">Privacidade</a></nav>
+</div></header>
+
+<main class="pagina">
+  <div class="estreita">
+    <img class="killer-topo" src="/mascote/pose-acenando.png" alt="O Killer acenando" width="120" height="141">
+    <h1>Baixe o KillerTime</h1>
+    <p class="sub">Filmes, séries e jogos numa lista só, que sabe em quais streamings e consoles você já tem cada um. <strong>Grátis</strong>.</p>
+
+    <div class="lojas">
+      <div class="cartao loja" id="loja-android">
+        <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
+        <div>
+          <h2>Android</h2>
+          <p>Google Play · grátis · em 2 passos</p>
+          <a class="botao" href="#android">Ver como baixar</a>
+        </div>
+      </div>
+      <div class="cartao loja" id="loja-iphone">
+        <div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg></div>
+        <div>
+          <h2>iPhone e iPad</h2>
+          <p>Em breve na App Store.</p>
+          <a class="botao contorno" href="mailto:contato@killertime.com.br?subject=Quero%20saber%20quando%20o%20KillerTime%20sair%20no%20iPhone">Me avise quando sair</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 08/12/2026: Android em TESTE FECHADO. O Google só mostra o app a quem está no grupo de testadores
+         (testadores-killertime@googlegroups.com, "qualquer pessoa pode participar", ligado ao teste fechado no Play Console).
+         Quando o app entrar na loja oficial: apagar esta seção e pôr o endereço em LOJAS.android. -->
+    <section class="android" id="android">
+      <span class="selo">Android · teste</span>
+      <h2>Baixar no Android em 2 passos</h2>
+      <p>No Android, o KillerTime ainda está no <strong>teste do Google</strong>. Por isso o Google pede que você entre na lista de testadores antes de baixar. Leva 1 minuto, menos que um trailer. 🍿</p>
+
+      <div class="antes">
+        <strong>Antes de começar:</strong> faça tudo <strong>no celular</strong>, com a <strong>mesma conta Google da Play Store</strong>.
+        Não sabe qual é? Abra a Play Store e toque na sua foto, no canto de cima.
+      </div>
+
+      <ol class="etapas">
+        <li>
+          <h3>Entre no grupo de testadores</h3>
+          <a class="botao" href="https://groups.google.com/g/testadores-killertime">1. Entrar no grupo</a>
+          <p>Na página que abrir, toque em <strong>“Participar do grupo”</strong>. Se pedir, entre com a sua conta Google.</p>
+        </li>
+        <li>
+          <h3>Baixe o KillerTime</h3>
+          <a class="botao" href="https://play.google.com/apps/testing/br.com.killertime.app">2. Baixar o KillerTime</a>
+          <p>Toque em <strong>“Tornar-se testador”</strong> (ou “Participar”). Depois, em <strong>“Baixar no Google Play”</strong> e em <strong>Instalar</strong>.</p>
+        </li>
+      </ol>
+
+      <div class="ajuda">
+        <h3>Não deu certo?</h3>
+        <ul>
+          <li><strong>Apareceu “não encontrado”?</strong> Faça o passo 1 primeiro. Se já fez, espere uns minutinhos e tente o passo 2 de novo.</li>
+          <li><strong>Conta errada:</strong> o grupo e a Play Store precisam estar na mesma conta Google.</li>
+          <li><strong>Ainda travou?</strong> Escreva pra <a href="mailto:contato@killertime.com.br">contato@killertime.com.br</a>.</li>
+        </ul>
+      </div>
+      <p class="obrigado">Fique com o app instalado: cada pessoa no teste ajuda o KillerTime a chegar na loja oficial. 💗</p>
+    </section>
+
+    <p class="contato">Dúvida ou defeito? Escreva pra <a href="mailto:contato@killertime.com.br">contato@killertime.com.br</a>.</p>
+  </div>
+</main>
+
+<script>
+  // Destaca a loja do aparelho de quem abriu (sem JavaScript, as duas aparecem iguais).
+  const sua = document.getElementById("loja-" + document.documentElement.dataset.aparelho);
+  if (sua) sua.classList.add("sua");
+</script>
+
+<footer class="rodape"><div class="largura">
+  <div><strong style="color:var(--txt)">KillerTime</strong> · feito no Brasil</div>
+  <nav aria-label="Rodapé"><a href="/suporte/">Ajuda</a><a href="/privacidade/">Privacidade</a><a href="/termos/">Termos</a></nav>
+</div></footer>
+</body>
+</html>
