@@ -5,25 +5,28 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="/estilo.css"></head><body>
 <header class="topo"><div class="largura"><a class="marca" href="/"><img src="/icone-96.png" alt="" width="34" height="34">KillerTime</a></div></header>
-<main class="texto-legal"><h1>Política de privacidade do KillerTime — RASCUNHO</h1>
-<p>Última atualização: 8 de dezembro de 2026</p>
+<main class="texto-legal"><h1>Política de privacidade do KillerTime</h1>
+<p>Última atualização: 13 de dezembro de 2026</p>
 <p>O KillerTime é um app para iPhone e Android para guardar filmes, séries e jogos que você quer ver ou jogar e acompanhar suas assinaturas de streaming. Quem responde por ele é Luiz Eduardo Alves Coutinho, contato: contato@killertime.com.br.</p>
 <h2>Em uma frase</h2>
 <p>Guardamos só o que o app precisa pra funcionar, não vendemos nada, não mostramos anúncio e não rastreamos você.</p>
-<h2>Se você usa sem conta</h2>
-<p>Tudo o que você faz fica <strong>só no seu aparelho</strong>: seu nome, sua lista, o que você marcou como visto, suas notas e resenhas, suas assinaturas (serviço, data, tipo e valor) e seus consoles. Nada disso é enviado pra nós. Se você apagar o app, esses dados se perdem.</p>
-<h2>Se você cria uma conta</h2>
-<p>Além do aparelho, guardamos no nosso servidor, pra sua lista ir com você pra outro aparelho:</p>
+<h2>O que guardamos</h2>
+<p>Para usar o KillerTime é preciso ter uma conta. Guardamos no seu aparelho e no nosso servidor, pra sua lista ir com você pra outro aparelho (inclusive de iPhone pra Android e vice-versa):</p>
 <ul>
 <li><strong>Sua identificação</strong>: o e-mail da conta (se você entra com a Apple, o e-mail que ela fornece, que pode ser um endereço de retransmissão que esconde o seu; se entra com o Google, no Android, o e-mail da sua Conta Google) e, se você criou senha, uma versão embaralhada dela, que nem a gente consegue ler.</li>
 <li><strong>Seu perfil</strong>: o nome que você informou, seus consoles, a fantasia do mascote e o ícone escolhido.</li>
-<li><strong>Seu plano</strong>: se a sua conta tem o plano Pro e até quando. Só o nosso servidor escreve isso; o app apenas lê a sua própria linha.</li>
+<li><strong>Seu plano</strong>: se a sua conta tem o Pro, até quando e de onde ele veio (App Store, Google Play ou cortesia). Só o nosso servidor escreve isso; o app apenas lê a sua própria linha.</li>
 <li><strong>Sua conta da Steam (só se você ligar)</strong>: o número público da sua conta, que o app usa pra buscar a lista de jogos e as horas jogadas. Você entra pela página da própria Steam, então <strong>nós nunca vemos a sua senha da Steam</strong>. Funciona só se o seu perfil da Steam deixar os detalhes dos jogos públicos. Dá pra desligar a qualquer momento no app, e apagar a conta apaga esse número.</li>
 <li><strong>Suas assinaturas</strong>: serviço, data de início, tipo e, se você informou, o valor.</li>
 <li><strong>Sua lista</strong>: os títulos, em que estado estão, os episódios marcados, horas jogadas, suas notas e resenhas.</li>
 </ul>
 <p>Hoje ninguém além de você vê sua lista, suas notas ou suas resenhas.</p>
-<h2>O que passa pela internet mesmo sem conta</h2>
+<h2>Se você assina o Pro</h2>
+<ul>
+<li><strong>O pagamento é feito pela loja</strong> do seu aparelho: a App Store (Apple) no iPhone ou o Google Play no Android. <strong>Nós nunca vemos os dados do seu cartão.</strong></li>
+<li><strong>RevenueCat</strong>: é o serviço que confirma a sua assinatura com a loja e avisa o nosso servidor. Ele recebe o número interno da sua conta no KillerTime (sem nome e sem e-mail) e os dados da compra que a loja informa (qual plano, datas, renovação, cancelamento, país e preço). Com isso o nosso servidor liga ou desliga o Pro na sua conta.</li>
+</ul>
+<h2>O que passa pela internet</h2>
 <ul>
 <li><strong>Buscas e detalhes de títulos</strong>: o que você digita na busca vai pro nosso servidor, que consulta o TMDB (The Movie Database), para filmes e séries, e o IGDB (da Twitch), para jogos, e devolve o resultado. Nenhum dos dois recebe nada que identifique você. A tela "Descobrir" (novidades e o que está em alta) funciona do mesmo jeito. Se você ligar o filtro "Só nos meus streamings", o nosso servidor também diz ao TMDB quais serviços você marcou, sem dizer quem você é. Nosso servidor registra tecnicamente cada pedido (endereço IP e o que foi pedido) por um período curto, pra achar defeitos e abusos; não ligamos esse registro à sua conta.</li>
 <li><strong>Imagens</strong> (capas, fundos, letreiros, logos): seu aparelho baixa direto dos servidores de imagem do TMDB, do IGDB e, para algumas logos de jogos, da Steam, que por isso enxergam seu endereço IP, como qualquer site que você visita.</li>
@@ -47,9 +50,10 @@
 <li><strong>IGDB (Twitch)</strong>: fornece as informações e imagens dos jogos.</li>
 <li><strong>Steam</strong>: só se você ligar a conta; fornece a lista de jogos e as horas.</li>
 <li><strong>Resend</strong>: envia os códigos de confirmação e de senha nova pro seu e-mail.</li>
+<li><strong>RevenueCat</strong>: só se você assina o Pro; confirma a assinatura com a Apple ou o Google (veja "Se você assina o Pro").</li>
 </ul>
 <h2>Por quanto tempo</h2>
-<p>Enquanto a conta existir. <strong>Apagar a conta</strong> (no app: Perfil → Conta → Apagar minha conta) apaga na hora, do servidor, seu perfil, suas assinaturas e sua lista.</p>
+<p>Enquanto a conta existir. <strong>Apagar a conta</strong> (no app: Perfil → Conta → Apagar minha conta) apaga na hora, do servidor, seu perfil, suas assinaturas e sua lista, e pede ao RevenueCat que apague o registro das suas compras. Apagar a conta <strong>não cancela</strong> uma assinatura do Pro: para isso, cancele na loja (App Store ou Google Play). A Apple e o Google guardam o histórico de compras de acordo com as regras deles.</p>
 <h2>Seus direitos (LGPD)</h2>
 <p>Você pode pedir pra ver, corrigir ou apagar seus dados, e tirar dúvidas, pelo contato@killertime.com.br. Apagar a conta você faz sozinho, no app, a qualquer momento.</p>
 <h2>Crianças</h2>
