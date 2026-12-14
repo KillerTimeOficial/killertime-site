@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /instagram/
 Sitemap: https://killertime.com.br/sitemap.xml
